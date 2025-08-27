@@ -1,0 +1,127 @@
+/* Import the Inter font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+/* General Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0f1e26;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+/* Disclaimer Banner */
+.disclaimer-banner {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+/* Hide the banner on screens 768px or wider */
+@media (min-width: 768px) {
+    .disclaimer-banner {
+        display: none;
+    }
+}
+
+/* Header and Navigation */
+.main-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1a1a2e;
+}
+.logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+.main-header h1 {
+    font-size: 24px;
+    margin: 0;
+    color: #fff;
+}
+.main-nav {
+    margin-left: auto; /* Pushes the nav to the right */
+}
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 700;
+}
+
+/* Hero Section (Welcome Area) */
+.hero-section {
+    background-image: url('hero-background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+.hero-text h2 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #fff;
+    margin: 0;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+.hero-text p {
+    font-size: 18px;
+    margin: 10px 0 25px 0;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+.hero-button {
+    background-color: #00a8ff;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+.hero-button:hover {
+    background-color: #007bb5;
+}
+
+/* Content Section ("What's Happening Now?") */
+.content-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+.content-section h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+.events-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Allows cards to stack on mobile */
+}
+.event-card {
+    background-color: #1a1a2e;
+    border-radius: 8px;
+    width: 350px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    overflow: hidden; /* Keeps the image inside the rounded corners */
+}
+.event-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Prevents image stretching */
+}
+.event-card h3 {
+    font-size: 22px;
+    margin: 15px;
+}
+.event-card p {
+    font-size: 16px;
+    padding: 0 15px 20px 15px;
+    color: #aaa;
+}
